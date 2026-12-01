@@ -1371,5 +1371,12 @@
     "videoUrn": "urn:li:video:D5610AQHPcmRiGD4TTA",
     "videoSeconds": 61.9,
     "videoFrames": 10
+  },
+  {
+    "postedAt": "2026-12-01T04:21:12.239Z",
+    "type": "ad",
+    "ad": "shift",
+    "article": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier",
+    "urn": "urn:li:share:7533384681912905728"
   }
 ]
