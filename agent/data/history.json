@@ -1455,5 +1455,28 @@
     "videoUrn": "urn:li:video:D4E10AQFx9-gWJxn41w",
     "videoSeconds": 61.6,
     "videoFrames": 10
+  },
+  {
+    "postedAt": "2026-12-09T00:28:37.642Z",
+    "type": "theory",
+    "theory": "Core Competency Theory",
+    "category": "Strategy",
+    "text": "Core Competency Theory: Know What You Should Never Outsource\n\nIn medical device service, outsourcing looks like math. A third party quotes installs cheaper than your field team. The spreadsheet says yes. Three years later nobody inside the company knows how to install your own platform.\n\nThis is Core Competency Theory, from Prahalad and Hamel. In plain terms, a core competence is the deep skill your whole business grows out of, and everything else is support you can buy.\n\nThe test is three questions. Run your service functions through it:\n\n• Does it reach many markets? Clinical training travels to every device you will ever launch.\n\n• Does the customer actually feel it? A practice feels uptime. It does not feel your dispatch software.\n\n• Could a competitor rebuild it in a year? Parts logistics, yes. Fifteen engineers who know aesthetics workflow, no.\n\nThe opposite is real too. Not everything deserves to be built in house.\n\nRent the warehouse.\n\nRent the phone system.\n\nOwn the knowledge that makes the device work in a real treatment room.\n\nWhat if your team could name, in one sentence, the one skill the company cannot survive losing?\n\nSupport functions can be bought. Competence has to be grown.\n\nAsk your team: what are we outsourcing today that we will regret in five years?",
+    "hashtags": [
+      "#CoreCompetency",
+      "#MedicalDevices",
+      "#MedicalAesthetics",
+      "#FieldService",
+      "#ServiceExcellence",
+      "#CustomerExperience",
+      "#OperationalExcellence",
+      "#Retention",
+      "#Leadership",
+      "#Strategy",
+      "#HighTouchService",
+      "#ClinicalTraining",
+      "#DeviceInstallation"
+    ],
+    "urn": "urn:li:share:7536225253883117568"
   }
 ]
