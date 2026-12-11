@@ -1485,5 +1485,27 @@
     "ad": "objection",
     "article": "https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization",
     "urn": "urn:li:share:7536653350793269248"
+  },
+  {
+    "postedAt": "2026-12-11T06:53:45.892Z",
+    "type": "theory",
+    "theory": "Game Theory",
+    "category": "Strategy",
+    "text": "Game Theory: Every Service Decision Is A Move The Other Side Will Answer\n\nIn medical device service, we plan as if the customer holds still. Cut a loaner from the contract, trim a site visit, tighten the SLA language. Then the practice answers back, and the savings disappear in escalations.\n\nThis is Game Theory, from von Neumann and Nash. In plain terms, your best move depends on what the other side does next, and they are deciding too.\n\nWatch the moves in the field:\n\n• You quietly stretch response times? The practice starts calling before they need you, just in case.\n\n• You discount to save a renewal? They expect the same discount every year after.\n\n• You fix something outside scope, no invoice? They call you first next time, instead of a competitor.\n\n• You win one hard negotiation? You pay for it at the next three.\n\nThe opposite matters too. One-shot thinking is fine when there is no next round. In service, there is always a next round.\n\nShort games reward leverage.\n\nLong games reward trust.\n\nPractices remember both.\n\nWhat if your team priced every decision by its second and third move, not its first?\n\nWinning a transaction is tactics. Winning the repeat is strategy.\n\nAsk your team: what did we win last quarter that quietly cost us this one?",
+    "hashtags": [
+      "#GameTheory",
+      "#MedicalDevices",
+      "#MedicalAesthetics",
+      "#FieldService",
+      "#ServiceExcellence",
+      "#CustomerExperience",
+      "#CustomerRetention",
+      "#OperationalExcellence",
+      "#B2BServices",
+      "#Leadership",
+      "#Strategy",
+      "#ServiceLeadership"
+    ],
+    "urn": "urn:li:share:7537046954896273408"
   }
 ]
