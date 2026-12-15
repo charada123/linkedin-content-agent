@@ -1533,5 +1533,12 @@
     "videoUrn": "urn:li:video:D5610AQFMmvPCVvCXZA",
     "videoSeconds": 72.3,
     "videoFrames": 11
+  },
+  {
+    "postedAt": "2026-12-15T11:05:56.459Z",
+    "type": "ad",
+    "ad": "competitors",
+    "article": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest/",
+    "urn": "urn:li:share:7538559967864242176"
   }
 ]
