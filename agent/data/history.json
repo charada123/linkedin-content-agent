@@ -1699,5 +1699,12 @@
     "videoUrn": "urn:li:video:D5610AQFgRONjfrN7wg",
     "videoSeconds": 66.7,
     "videoFrames": 10
+  },
+  {
+    "postedAt": "2026-12-25T19:30:30.102Z",
+    "type": "ad",
+    "ad": "objection",
+    "article": "https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization",
+    "urn": "urn:li:share:7542310822753214465"
   }
 ]
